@@ -22,8 +22,8 @@
 				<div class=" text-sm text-slate-700 dark:text-orange-500">
 					Sveltekit • Tailwind4 • Cloudflare
 				</div>
-				<div class=" text-sm text-slate-700 dark:text-zinc-300">
-					Prevoius: NextJS • Shadcn • StoryBook
+				<div class=" text-sm text-slate-400 dark:text-zinc-600">
+					Prevoius: React/NextJS • Shadcn • StoryBook • Vanila JS & CSS
 				</div>
 			</div>
 			<!-- <span class="my-1 dark:text-orange-500">⌁</span> -->
