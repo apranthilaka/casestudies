@@ -26,7 +26,6 @@
 					Prevoius: React/NextJS • Shadcn • StoryBook • Vanila JS & CSS
 				</div>
 			</div>
-			<!-- <span class="my-1 dark:text-orange-500">⌁</span> -->
 
 			<div class="mb-2 text-center">
 				<span class="text-sm text-slate-500 dark:text-zinc-500">Status</span>
@@ -35,56 +34,6 @@
 					Migrating Projects & Components
 				</div>
 			</div>
-
-			<!-- <div class="flex flex-col">
-				<div class="text-center text-sm text-slate-500 dark:text-zinc-500">
-					<span class="font-mono text-xs">2027</span> Projects
-				</div>
-				<div class="flex gap-4">
-					<div>
-						<a
-							class="inline-flex w-full items-center justify-center text-center text-sm text-orange-600 dark:text-orange-500"
-							href="/stackstore"
-						>
-							StackStore
-						</a>
-					</div>
-					<div>
-						<a
-							class="inline-flex w-full items-center justify-center text-center text-sm text-orange-600 dark:text-orange-500"
-							href="/metaful"
-						>
-							Metaful
-						</a>
-					</div>
-
-					<div>
-						<a
-							class="inline-flex w-full items-center justify-center text-center text-sm text-orange-600 dark:text-orange-500"
-							href="/kaleora"
-						>
-							Kaleora
-						</a>
-					</div>
-					<div>
-						<a
-							class="inline-flex w-full items-center justify-center text-center text-sm text-orange-600 dark:text-orange-500"
-							href="/obrand"
-						>
-							Obrand
-						</a>
-					</div>
-
-					<div>
-						<a
-							class="inline-flex w-full items-center justify-center text-center text-sm text-orange-600 dark:text-orange-500"
-							href="/eyecandy"
-						>
-							EyeCandy
-						</a>
-					</div>
-				</div>
-			</div> -->
 		</div>
 	{/if}
 </div>
