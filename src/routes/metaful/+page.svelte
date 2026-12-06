@@ -1,4 +1,4 @@
-<div class=" aspect-1920/1080 w-full dark:border-zinc-700 dark:bg-zinc-800">
+<div class=" aspect-4/3 w-full max-w-[1600px] p-11 dark:border-zinc-700 dark:bg-zinc-800">
 	<!-- <div>Figma Proto</div> -->
 	<iframe
 		class="h-full w-full border-none bg-transparent"
@@ -7,8 +7,10 @@
 	></iframe>
 </div>
 
-<div class="flex w-full max-w-360 flex-col gap-20 p-11 text-base text-slate-800 dark:text-zinc-300">
-	<div class="max-w-[1200px]">
+<div
+	class="flex w-full max-w-[1600px] flex-col gap-20 p-11 text-base text-slate-800 dark:text-zinc-300"
+>
+	<div class="">
 		<p class="text-5xl font-semibold text-slate-950 dark:text-zinc-100">
 			Metaful: Team Management Dashboard
 		</p>
@@ -28,7 +30,7 @@
 	</div>
 
 	<div
-		class="neutrak-500 bg:border-zinc-800 aspect-1920/1080 w-full rounded-lg border border-neutral-300 bg-slate-200/50 object-cover p-3 dark:border-zinc-700 dark:bg-zinc-800"
+		class="neutrak-500 bg:border-zinc-800 aspect-1920/1080 w-full max-w-[1600px] rounded-lg border border-neutral-300 bg-slate-200/50 object-cover p-3 dark:border-zinc-700 dark:bg-zinc-800"
 	>
 		<!-- <div>Figma Proto</div> -->
 		<iframe
