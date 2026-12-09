@@ -85,6 +85,11 @@
 						Migrating Projects & Components
 					</div>
 				</div>
+				<div
+					class="mt-10 rounded-md border border-neutral-300 px-5 py-2 dark:border-neutral-500 dark:text-neutral-200"
+				>
+					<a href="/projects"> All Projects</a>
+				</div>
 			</div>
 		{/if}
 	</div>
