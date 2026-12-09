@@ -56,7 +56,7 @@
 
 <div class="flex flex-col items-center gap-10 p-10">
 	<div
-		class="flex h-full min-h-[500px] w-full max-w-[1800px] items-center justify-center rounded-xl bg-white shadow-sm dark:text-neutral-500"
+		class="flex h-full min-h-[500px] w-full max-w-[1800px] items-center justify-center rounded-xl bg-neutral-100 dark:bg-neutral-900 dark:text-neutral-500"
 	>
 		{#if show}
 			<div in:fly={{ y: 20, duration: 700 }} class="flex flex-col items-center justify-center p-10">
@@ -66,12 +66,12 @@
 				<span class="my-1 dark:text-orange-500">⌁</span>
 
 				<div class="mb-2 text-center">
-					<span class=" text-slate-500 dark:text-zinc-500">Current Stack</span>
+					<span class=" text-slate-500 dark:text-neutral-500">Current Stack</span>
 
 					<div class="  text-slate-700 dark:text-orange-500">
 						Sveltekit • Tailwind4 • Cloudflare
 					</div>
-					<div class="  text-slate-400 dark:text-zinc-600">
+					<div class="  text-slate-400 dark:text-neutral-300">
 						Prevoius: React/NextJS • Shadcn • StoryBook • Vanila JS & CSS
 					</div>
 				</div>
@@ -79,7 +79,7 @@
 				<span class="my-1 dark:text-orange-500">⌁</span>
 
 				<div class="mb-2 text-center">
-					<span class=" text-slate-500 dark:text-zinc-500">Status</span>
+					<span class=" text-slate-500 dark:text-neutral-500">Status</span>
 
 					<div class=" text-sm text-slate-700 dark:text-orange-500">
 						Migrating Projects & Components

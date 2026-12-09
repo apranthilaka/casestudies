@@ -79,7 +79,7 @@
 			<a target="_blank" class=" cursor-not-allowed text-neutral-700 dark:text-orange-500" href="#">
 				About Me
 			</a>
-			<!-- <Toggler /> -->
+			<Toggler />
 		</div>
 	</header>
 
