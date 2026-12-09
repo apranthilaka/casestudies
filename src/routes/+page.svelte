@@ -60,24 +60,26 @@
 	>
 		{#if show}
 			<div in:fly={{ y: 20, duration: 700 }} class="flex flex-col items-center justify-center p-10">
-				<div class="mb-2 text-base font-semibold text-slate-950 dark:text-zinc-300">
+				<div class="mb-2 text-lg font-semibold text-slate-950 dark:text-zinc-300">
 					Migrating Components, Projects are Launching Soon!.
 				</div>
 				<span class="my-1 dark:text-orange-500">⌁</span>
 
 				<div class="mb-2 text-center">
-					<span class="text-sm text-slate-500 dark:text-zinc-500">Current Stack</span>
+					<span class=" text-slate-500 dark:text-zinc-500">Current Stack</span>
 
-					<div class=" text-sm text-slate-700 dark:text-orange-500">
+					<div class="  text-slate-700 dark:text-orange-500">
 						Sveltekit • Tailwind4 • Cloudflare
 					</div>
-					<div class=" text-sm text-slate-400 dark:text-zinc-600">
+					<div class="  text-slate-400 dark:text-zinc-600">
 						Prevoius: React/NextJS • Shadcn • StoryBook • Vanila JS & CSS
 					</div>
 				</div>
 
+				<span class="my-1 dark:text-orange-500">⌁</span>
+
 				<div class="mb-2 text-center">
-					<span class="text-sm text-slate-500 dark:text-zinc-500">Status</span>
+					<span class=" text-slate-500 dark:text-zinc-500">Status</span>
 
 					<div class=" text-sm text-slate-700 dark:text-orange-500">
 						Migrating Projects & Components

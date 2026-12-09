@@ -65,22 +65,18 @@
 				{/if}
 			</div>
 			<div>
-				<a class=" font-jetbrains text-slate-950 dark:text-orange-500" href="./"> @components </a>
+				<a class="  text-slate-950 dark:text-orange-500" href="./"> @components </a>
 			</div>
 		</div>
 		<div class="flex flex-row items-center gap-4">
 			<a
 				target="_blank"
-				class=" font-jetbrains text-neutral-700 dark:text-orange-500"
+				class="  text-neutral-700 dark:text-orange-500"
 				href="https://apranthilaka.com/"
 			>
 				@apranthilaka
 			</a>
-			<a
-				target="_blank"
-				class=" cursor-not-allowed font-jetbrains text-neutral-700 dark:text-orange-500"
-				href="#"
-			>
+			<a target="_blank" class=" cursor-not-allowed text-neutral-700 dark:text-orange-500" href="#">
 				About Me
 			</a>
 			<!-- <Toggler /> -->
