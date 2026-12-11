@@ -44,7 +44,7 @@
 			projectUrl: '/projects/stackstore'
 		},
 		{
-			projectName: '05. Eye Candy',
+			projectName: '05. Components',
 			projectCover: eyeCandyCover,
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
@@ -76,17 +76,17 @@
 </script>
 
 <div class="flex flex-col items-center gap-10 p-10">
-	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(500px,1fr))] gap-10">
+	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
 		{#each projectList as project, index (project.projectName)}
 			<a
 				href={project.projectUrl}
 				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
-				class=" flex flex-col overflow-hidden rounded-xl shadow-sm"
+				class="flex flex-col overflow-hidden rounded-xl shadow-sm transition-all duration-300 ease-out hover:scale-[1.03]"
 			>
 				<div class="aspect-4/3 overflow-clip">
-					<img class="bg-cover" src={project.projectCover} alt="" />
+					<img class="h-full w-full object-cover" src={project.projectCover} alt="" />
 				</div>
-				<div class="bg-white px-7 py-5">
+				<div class="flex-1 bg-white px-7 py-5">
 					<p class="text-lg font-semibold">
 						{project.projectName}
 					</p>

@@ -77,8 +77,8 @@
 
 					<a
 						class="rounded-md px-3 py-2 text-sm font-medium transition-colors {isActive
-							? 'bg-blue-600  text-white'
-							: 'text-gray-700 hover:bg-gray-100'}"
+							? 'bg-blue-600 text-white   dark:bg-orange-500'
+							: 'text-gray-700 hover:bg-gray-100 dark:text-gray-400'}"
 						href={resolve(item.href)}
 					>
 						{item.label}
