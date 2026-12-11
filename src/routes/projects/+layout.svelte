@@ -5,6 +5,8 @@
 	import { fly } from 'svelte/transition';
 	import { PanelLeftClose, PanelLeftOpen } from '@lucide/svelte';
 
+	import { page } from '$app/state';
+
 	let { children } = $props();
 
 	let isLeftMenuVisible = $state(false);
@@ -19,12 +21,11 @@
 
 	const navItems = [
 		{ label: 'All Projects', href: '/projects' },
-		{ label: 'Neon Loom', href: '/projects/neonloom' },
-		{ label: 'Kaleora', href: '/projects/kaleora' },
+		{ label: 'North Beam Pay', href: '/projects/northbeampay' },
+		{ label: 'Canopy Metrics', href: '/projects/canopymetrics' },
+		{ label: 'Vanguard Financial', href: '/projects/vanguardfinancial' },
 		{ label: 'Stackstore', href: '/projects/stackstore' },
-		{ label: 'Obrand', href: '/projects/obrand' },
-		{ label: 'Eyecandy', href: '/projects/eyecandy' },
-		{ label: 'Metaful', href: '/projects/metaful' }
+		{ label: 'Eyecandy', href: '/projects/eyecandy' }
 	];
 </script>
 
@@ -44,7 +45,7 @@
 				{/if}
 			</div>
 			<div>
-				<a class="  text-slate-950 dark:text-orange-500" href="./"> Home </a>
+				<a class="  text-slate-950 dark:text-orange-500" href="/"> Home </a>
 			</div>
 		</div>
 		<div class="flex flex-row items-center gap-4">
@@ -68,10 +69,18 @@
 		{#if isLeftMenuVisible}
 			<div
 				in:fly={{ x: -50, duration: 500 }}
-				class=" flex w-65 flex-col gap-3 border-r border-slate-300 p-5 text-base dark:border-zinc-800"
+				out:fly={{ x: -50, duration: 500 }}
+				class=" flex w-62 flex-col gap-1 border border-r border-slate-300 px-2 py-3 pr-5 text-base dark:border-zinc-800"
 			>
 				{#each navItems as item (item.label)}
-					<a href={resolve(item.href)}>
+					{@const isActive = page.url.pathname === item.href}
+
+					<a
+						class="rounded-md px-3 py-2 text-sm font-medium transition-colors {isActive
+							? 'bg-blue-600  text-white'
+							: 'text-gray-700 hover:bg-gray-100'}"
+						href={resolve(item.href)}
+					>
 						{item.label}
 					</a>
 				{/each}

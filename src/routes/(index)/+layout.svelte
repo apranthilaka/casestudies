@@ -3,10 +3,6 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
 	import Toggler from '#lib/components/Toggler.svelte';
-	import { onMount } from 'svelte';
-	import { fly } from 'svelte/transition';
-	import { PanelLeftClose, PanelLeftOpen } from '@lucide/svelte';
-	import { page } from '$app/state';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -24,7 +20,8 @@
 				<a class="  text-slate-950 dark:text-orange-500" href="./"> Design Case Studies </a>
 			</div>
 		</div>
-		<div class="flex flex-row items-center gap-4">
+
+		<div class="flex flex-row items-center gap-5">
 			<a
 				target="_blank"
 				class="  text-neutral-700 dark:text-orange-500"
@@ -35,6 +32,7 @@
 			<a target="_blank" class=" cursor-not-allowed text-neutral-700 dark:text-orange-500" href="#">
 				About Me
 			</a>
+			<a class=" text-neutral-700 dark:text-orange-500" href="/projects"> All Projects </a>
 			<Toggler />
 		</div>
 	</header>

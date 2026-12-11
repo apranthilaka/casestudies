@@ -2,6 +2,6 @@
 	let { children } = $props();
 </script>
 
-<main class="flex h-full w-full items-center justify-center">
+<div class="flex w-full flex-col items-center justify-center">
 	{@render children()}
-</main>
+</div>

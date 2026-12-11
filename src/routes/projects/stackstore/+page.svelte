@@ -1,6 +1,8 @@
 <script>
 	import { fly } from 'svelte/transition';
 	import PurchaseCard from './components/PurchaseCard.svelte';
+	import Title from '#lib/components/Title.svelte';
+	import Heading from '#lib/components/Heading.svelte';
 
 	let animationState = $state(false);
 
@@ -42,26 +44,15 @@
 
 {#if animationState}
 	<main in:fly={{ y: 50, duration: 700 }} class="flex h-auto w-full max-w-360 flex-col gap-20 p-1">
-		<div class="w-full">
-			<p class="text-5xl font-semibold text-neutral-950 dark:text-zinc-100">
-				Stack Store UX Revamp
-			</p>
-			<p class="mt-4 text-3xl leading-11 text-neutral-500">
-				As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit
-				the existing experience and solve critical usability bottlenecks. This case study highlights
-				key friction points discovered during the audit and details the targeted design solutions
-				implemented to optimize the overall user journey.
-			</p>
-		</div>
-		<div class="w-full">
-			<p class="text-xl font-semibold text-neutral-950">
-				Reducing Card Clutter & Simplifying Entry Points
-			</p>
-			<p class="mt-2 text-xl text-neutral-500">
-				To reduce cognitive overload, product cards dynamically adapt to each step of the user
-				flow—displaying only the essential information and actions required for that specific stage.
-			</p>
-		</div>
+		<Heading
+			heading="StackStore UX Revamp"
+			content="StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey."
+		/>
+
+		<Title
+			title="1. The Context"
+			content="StackStore is a growing Sri Lankan online retail marketplace catering to diverse shopper segments across multiple product categories. Over a focused UX initiative, I led the end-to-end product design and visual direction of the platform from start to finish—auditing the existing shopping experience, defining a refreshed brand identity, and designing a scalable, persona-driven interface to help local shoppers browse, compare, and purchase products without friction."
+		/>
 
 		<div class="flex w-full flex-col gap-5">
 			<div
@@ -85,6 +76,27 @@
 				<PurchaseCard />
 			</div> -->
 		</div>
+
+		<Title
+			title="2. The Problems"
+			content="Through a comprehensive UX audit and user research across distinct customer segments, I uncovered three major bottlenecks holding back engagement and conversion. First, product cards across the site were overcrowded with every possible piece of metadata and action button at once, causing heavy cognitive overload and slowing down browsing decisions. Second, the platform relied on a rigid, one-size-fits-all listing layout that failed to serve the vastly different needs of diverse buyer personas across specialized product categories. Third, an inconsistent visual language and outdated brand presentation lacked the clarity and polish needed to build strong shopper trust."
+		/>
+
+		<Title
+			title="3. The Strategy"
+			content="Starting from the ground up, I anchored the project in progressive disclosure, persona-driven architecture, and cohesive brand storytelling. Before executing the core interface, I ran collaborative brand exploration sessions to establish a clean, modern visual direction and design system. From there, my strategy focused on adapting interface density to each stage of the buyer's journey—showing only what is needed at each step—while tailoring category layouts to match the exact decision-making criteria of distinct user personas."
+		/>
+
+		<Title
+			title="4. What I Designed"
+			content="
+      I delivered a complete end-to-end product design system spanning brand identity, adaptive components, and specialized category experiences. First, I designed dynamic, stage-aware product cards that strip away visual clutter by displaying only the specific information and actions relevant to the user's current step in the flow. Second, after mapping out four distinct buyer personas through user research, I created four tailored product card and category listing variations—ensuring each customer segment saw the exact specifications, pricing cues, and utility details they cared about most. Third, I unified the platform under a refreshed visual identity with consistent typography, spacing, and UI tokens."
+		/>
+
+		<Title
+			title="5. The Results"
+			content="Following the rollout of the revamped StackStore experience, the platform achieved markedly faster product discovery and stronger engagement across customer segments. Simplifying entry points and reducing card clutter significantly lowered bounce rates on category pages, while persona-tailored listings improved product comparison speed and drove higher add-to-cart conversions across both desktop and mobile shoppers."
+		/>
 	</main>
 {/if}
 

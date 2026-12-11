@@ -3,72 +3,78 @@
 
 	let show = $state(false);
 
-	import projectOneCover from '#lib/assets/neonloom/neon-loom-1.png';
-	import projectTwoCover from '#lib/assets/neonloom/neon-loom-2.png';
-	import projectThreeCover from '#lib/assets/neonloom/neon-loom-1.png';
-	import projectFourCover from '#lib/assets/neonloom/neon-loom-2.png';
-	import projectFiveCover from '#lib/assets/neonloom/neon-loom-1.png';
-	import projectSixCover from '#lib/assets/neonloom/neon-loom-2.png';
+	import northbeamPayCover from '#lib/assets/northbeampay/northbeampay1.png';
+	import canopymetricsCover from '#lib/assets/canopymetrics/canopymetrics1.png';
+	import vanguardFinancialCover from '#lib/assets/vanguardfinancial/vanguardvinancial1.png';
+	import StackStoreCover from '#lib/assets/stackstore/stackstore1.png';
+	import eyeCandyCover from '#lib/assets/eyeCandy/eyecandy1.jpg';
 
 	let projectList = $state([
 		{
-			projectName: 'Project one',
-			projectCover: projectOneCover,
+			projectName: '01. Northbeam Pay',
+			projectCover: northbeamPayCover,
 			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
+				'Clearpath for Northbeam Pay Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
+			projectUrl: '/projects/northbeampay'
+		},
+
+		{
+			projectName: '02. Canopy Metrics',
+			projectCover: canopymetricsCover,
+			description:
+				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
+			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: 'Project two',
-			projectCover: projectTwoCover,
+			projectName: '03. Vanguard Financial',
+			projectCover: vanguardFinancialCover,
 			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
+				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
+			projectUrl: '/projects/vanguardfinancial'
 		},
 		{
-			projectName: 'Project three',
-			projectCover: projectThreeCover,
+			projectName: '04. StackStore',
+			projectCover: StackStoreCover,
 			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
+				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
+			projectUrl: '/projects/stackstore'
 		},
 		{
-			projectName: 'Project four',
-			projectCover: projectFourCover,
+			projectName: '05. Components',
+			projectCover: eyeCandyCover,
 			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
-		},
-		{
-			projectName: 'Project five',
-			projectCover: projectFiveCover,
-			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
-		},
-		{
-			projectName: 'Project siz',
-			projectCover: projectSixCover,
-			description:
-				'Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti consequuntur non autem qui quaerat, sed alias.'
+				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
+			projectUrl: '/projects/eyecandy'
 		}
 	]);
 </script>
 
 <div class="flex flex-col items-center gap-10 p-10">
-	<div class="grid w-full max-w-[1800px] grid-cols-[repeat(auto-fit,minmax(500px,1fr))] gap-10">
+	<div
+		class="grid w-full max-w-[1800px] grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10"
+	>
 		{#each projectList as project, index (project.projectName)}
-			<div
+			<a
+				href={project.projectUrl}
 				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
-				class=" flex flex-col overflow-hidden rounded-xl shadow-sm"
+				class="flex flex-col overflow-hidden rounded-xl shadow-sm"
 			>
-				<div class="aspect-4/3">
-					<img src={project.projectCover} alt="" />
+				<div class="aspect-4/3 overflow-hidden">
+					<img
+						src={project.projectCover}
+						alt={project.projectName}
+						class="h-full w-full object-cover"
+					/>
 				</div>
-				<div class="bg-white px-7 py-5">
-					<p class="text-lg font-semibold">
+				<div class="flex-1 bg-white px-7 py-5">
+					<p class="line-clamp-3 text-lg font-semibold">
 						{project.projectName}
 					</p>
-					<p class=" text-slate-500">
+					<p class="line-clamp-2 text-slate-500">
 						{project.description}
 					</p>
 				</div>
-			</div>
+			</a>
 		{/each}
 	</div>
 </div>
