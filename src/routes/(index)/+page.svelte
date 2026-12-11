@@ -49,6 +49,28 @@
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy'
+		},
+		{
+			projectName: '06. Northbeam Pay',
+			projectCover: northbeamPayCover,
+			description:
+				'Clearpath for Northbeam Pay, Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
+			projectUrl: '/projects/northbeampay'
+		},
+
+		{
+			projectName: '07. Canopy Metrics',
+			projectCover: canopymetricsCover,
+			description:
+				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
+			projectUrl: '/projects/canopymetrics'
+		},
+		{
+			projectName: '08. Vanguard Financial',
+			projectCover: vanguardFinancialCover,
+			description:
+				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
+			projectUrl: '/projects/vanguardfinancial'
 		}
 	]);
 </script>
