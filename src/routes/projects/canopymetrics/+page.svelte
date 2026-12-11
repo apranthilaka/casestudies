@@ -3,7 +3,8 @@
 	import Heading from '#lib/components/Heading.svelte';
 	import { fly } from 'svelte/transition';
 
-	import northbeampay1 from '#lib/assets/northbeampay/northbeampay1.png';
+	import canopymetrics1 from '#lib/assets/canopymetrics/canopymetrics1.png';
+	import canopymetrics2 from '#lib/assets/canopymetrics/canopymetrics2.png';
 
 	let show = $state(false);
 
@@ -32,7 +33,7 @@
 			in:fly={{ y: 20, duration: 700, delay: 300 }}
 		>
 			<div>
-				<img src={northbeampay1} alt="Neon Loom project preview" />
+				<img src={canopymetrics1} alt="Neon Loom project preview" />
 			</div>
 			<div class="h-5 text-sm italic">
 				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
@@ -53,6 +54,18 @@
 			title="4. What I Designed"
 			content="I built the entire product experience from the ground up using a scalable, modular design system tailored for dense environmental data. First, I designed a guided Data Ingestion Hub that automatically detects missing utility bills and walks suppliers through fixing formatting errors upon upload. Second, I created an interactive Emissions Breakdown Explorer where analysts can click any carbon total to inspect raw activity logs, conversion formulas, and regional benchmarks. Third, I built an Audit Readiness Portal that compiles verified metrics, supporting evidence, and timestamped executive sign-offs into one-click regulatory exports."
 		/>
+
+		<div
+			class=" flex aspect-4/3 w-full flex-col gap-3 overflow-hidden rounded-2xl bg-white dark:border-zinc-700 dark:bg-zinc-800"
+			in:fly={{ y: 20, duration: 700, delay: 300 }}
+		>
+			<div>
+				<img src={canopymetrics2} alt="Neon Loom project preview" />
+			</div>
+			<div class="h-5 text-sm italic">
+				Exploration 01 — Testing card surfaces, typographic contrast, and functional status accents
+			</div>
+		</div>
 
 		<Title
 			title="5. The Results"
