@@ -6,6 +6,41 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* timeless font  */
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src:
+		url('/fonts/TimelessSans-Italic-VF.woff2') format('woff2-variations'),
+		url('/fonts/TimelessSans-Italic-VF.ttf') format('truetype-variations');
+	font-weight: 300 800;
+	font-style: italic;
+	font-display: swap;
+}
+
+/* 2. Timeless Serif */
+@font-face {
+	font-family: 'Timeless Serif';
+	src:
+		url('/fonts/TimelessSerif-VF.woff2') format('woff2-variations'),
+		url('/fonts/TimelessSerif-VF.ttf') format('truetype-variations');
+	font-weight: 300 800;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Serif';
+	src:
+		url('/fonts/TimelessSerif-Italic-VF.woff2') format('woff2-variations'),
+		url('/fonts/TimelessSerif-Italic-VF.ttf') format('truetype-variations');
+	font-weight: 300 800;
+	font-style: italic;
+	font-display: swap;
+}
+
+/* timeless font  */
+
 @theme {
 	/* Makes Figtree the default sans font */
 	--font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
@@ -19,6 +54,11 @@
 
 	--text-base: 0.9375rem; /* 15px */
 	--text-base--line-height: 1.5rem; /* 24px */
+
+	/* timeless font  */
+	--font-timelesssans: 'Timeless Sans', ui-sans-serif, system-ui, sans-serif;
+	--font-timelessserif: 'Timeless Serif', ui-serif, Georgia, serif;
+	/* timeless font  */
 }
 
 @utility no-scrollbar {

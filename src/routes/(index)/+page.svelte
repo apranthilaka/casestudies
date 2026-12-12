@@ -75,7 +75,7 @@
 	]);
 </script>
 
-<div class="flex flex-col items-center gap-10 p-10">
+<div class="flex flex-col items-center gap-10 p-5">
 	<div class="grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,500px),1fr))] gap-10">
 		{#each projectList as project, index (project.projectName)}
 			<a

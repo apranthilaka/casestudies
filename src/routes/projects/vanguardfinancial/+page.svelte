@@ -28,7 +28,7 @@
 		/>
 
 		<div
-			class=" aspect-4/3 w-full overflow-hidden rounded-2xl bg-white dark:border-zinc-700 dark:bg-zinc-800"
+			class=" transition- flex aspect-4/3 w-full flex-col gap-3 overflow-hidden rounded-2xl bg-white transition-all duration-300 hover:scale-[1.09] dark:border-zinc-700 dark:bg-zinc-800"
 		>
 			<img
 				src={vanguardFinancial1}

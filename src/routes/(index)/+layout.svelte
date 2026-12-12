@@ -13,7 +13,7 @@
 
 <div class="flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-app">
 	<header
-		class="flex h-15 w-full shrink-0 flex-row items-center justify-between border-b border-slate-300 px-5 text-sm dark:border-zinc-800"
+		class="flex h-15 w-full shrink-0 flex-row items-center justify-between border-b border-slate-300 px-5 pr-8 text-sm dark:border-zinc-800"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
